@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zynk — Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M3 12h3v7H3zM8 7h3v12H8zM13 3h3v16h-3z" fill="#c88bff"/></svg>
+        <div class="brand-text">Zynk</div>
+      </div>
+      <nav class="menu">
+        <a href="index.html" class="menu-item">Home</a>
+        <a href="chat.html" class="menu-item">Live Chat</a>
+        <a href="profile.html" class="menu-item active">Profile</a>
+      </nav>
+      <div class="sidebar-bottom">Version 1.0</div>
+    </aside>
+
+    <main class="main profile-main">
+      <div class="profile-top">
+        <img src="https://i.ibb.co/9nRrV4M/girls-group.jpg" alt="Roomies" class="profile-pic">
+        <div class="profile-info">
+          <h1 id="profileName">roomies</h1>
+          <p class="tagline">Vibing with Music 💜 | Bollywood & Punjabi Beats Fan</p>
+          <div class="chips" id="favArtists">
+            <!-- injected -->
+          </div>
+        </div>
+      </div>
+
+      <section class="playlist-section">
+        <h2>My Playlists</h2>
+        <div class="playlist-grid">
+          <div class="p-card"><img src="https://images.unsplash.com/photo-1516675302208-5e533e0c77c0?auto=format&fit=crop&w=600&q=60"><div>Chill Vibe<br><small>12 Tracks</small></div></div>
+          <div class="p-card"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=60"><div>Workout<br><small>18 Tracks</small></div></div>
+          <div class="p-card"><img src="https://images.unsplash.com/photo-1525286116112-b59af11adad1?auto=format&fit=crop&w=600&q=60"><div>Relax<br><small>20 Tracks</small></div></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Top Music</h2>
+        <div id="profileTop" class="tracks-list"></div>
+      </section>
+    </main>
+
+    <aside class="rightpanel">
+      <div class="right-section">
+        <h4>Liked</h4>
+        <ul id="likedList"></ul>
+      </div>
+      <div class="right-section">
+        <h4>Recently Played</h4>
+        <ul id="recentProfile"></ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- player reused -->
+  <div class="player" id="playerP">
+    <div class="player-left">
+      <img id="playerCoverP" alt="cover" src="">
+      <div class="player-meta">
+        <div id="playerTitleP">Not playing</div>
+        <div id="playerArtistP">—</div>
+      </div>
+    </div>
+    <div class="player-center">
+      <div class="controls">
+        <button id="prevP">⏮</button>
+        <button id="playP">▶</button>
+        <button id="nextP">⏭</button>
+      </div>
+      <div class="progress">
+        <span id="curTimeP">0:00</span>
+        <input id="progressP" type="range" min="0" max="100" value="0">
+        <span id="durTimeP">0:00</span>
+      </div>
+    </div>
+    <div class="player-right">
+      <button id="favBtnP">♡</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

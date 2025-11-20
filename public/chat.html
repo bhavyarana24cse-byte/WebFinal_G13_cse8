@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zynk — Live Chat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M3 12h3v7H3zM8 7h3v12H8zM13 3h3v16h-3z" fill="#c88bff"/></svg>
+        <div class="brand-text">Zynk</div>
+      </div>
+      <nav class="menu">
+        <a href="index.html" class="menu-item">Home</a>
+        <a href="chat.html" class="menu-item active">Live Chat</a>
+        <a href="profile.html" class="menu-item">Profile</a>
+      </nav>
+      <div class="sidebar-bottom">Version 1.0</div>
+    </aside>
+
+    <main class="chat-main">
+      <header class="chat-header">
+        <h2>Live Chat Members</h2>
+        <div class="avatars">
+          <img src="https://i.pravatar.cc/32?img=3">
+          <img src="https://i.pravatar.cc/32?img=4">
+          <img src="https://i.pravatar.cc/32?img=5">
+        </div>
+      </header>
+
+      <div id="chatWindow" class="chat-window"></div>
+
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" placeholder="Type Message" autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </main>
+
+    <aside class="rightpanel">
+      <div class="right-section">
+        <h4>Groups</h4>
+        <ul>
+          <li>Bollywood Tracks <small>620+</small></li>
+          <li>Bhajan <small>300+</small></li>
+          <li>Old Is Gold <small>1750+</small></li>
+        </ul>
+      </div>
+      <div class="right-section">
+        <h4>Recently Played</h4>
+        <ul id="recentChat"></ul>
+      </div>
+    </aside>
+  </div>
+
+  <div class="player small" id="playerChat">
+    <div class="player-left">
+      <img id="playerCoverChat" alt="cover" src="">
+      <div class="player-meta">
+        <div id="playerTitleChat">Not playing</div>
+        <div id="playerArtistChat">—</div>
+      </div>
+    </div>
+    <div class="player-center">
+      <div class="controls">
+        <button id="playChat">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

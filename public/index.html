@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zynk — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+          <path d="M3 12h3v7H3zM8 7h3v12H8zM13 3h3v16h-3z" fill="#c88bff"/>
+        </svg>
+        <div class="brand-text">Zynk</div>
+      </div>
+
+      <nav class="menu">
+        <a href="index.html" class="menu-item active">Home</a>
+        <a href="chat.html" class="menu-item">Live Chat</a>
+        <a href="profile.html" class="menu-item">Profile</a>
+        <a href="#" class="menu-item">Favorites</a>
+        <a href="#" class="menu-item">Friends</a>
+      </nav>
+
+      <div class="mini">
+        <h4>Top Artists</h4>
+        <div class="chips">
+          <span>Arijit Singh</span>
+          <span>Shreya Ghoshal</span>
+          <span>AP Dhillon</span>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">Version 1.0</div>
+    </aside>
+
+    <!-- CENTER -->
+    <main class="main">
+      <header class="topbar">
+        <div class="search-wrap">
+          <input id="search" placeholder="Search music, artist, genre..." autocomplete="off" />
+        </div>
+        <div class="profile-mini">
+          <img src="https://i.pravatar.cc/40?img=12" alt="roomies">
+          <div class="name">roomies</div>
+        </div>
+      </header>
+
+      <!-- GENRES -->
+      <section class="discover">
+        <h2>Discover Genre</h2>
+        <div class="discover-grid" id="genreGrid">
+          <!-- Injected by script.js -->
+        </div>
+      </section>
+
+      <!-- RECOMMENDED SONGS -->
+      <section class="recommended">
+        <div class="section-head">
+          <h2>Recommendations</h2>
+          <a id="showMore" class="link">Show More &gt;&gt;</a>
+        </div>
+
+        <div id="tracks" class="tracks-list">
+          <!-- Injected songs from backend -->
+        </div>
+      </section>
+    </main>
+
+    <!-- RIGHT PANEL -->
+    <aside class="rightpanel">
+      <div class="user-card">
+        <img src="https://i.pravatar.cc/88?img=5" alt="roomies">
+        <div>
+          <div class="user-name">roomies</div>
+          <div class="user-tag">Vibing with Music!</div>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <h4>Top Artists</h4>
+        <ul id="topArtists"></ul>
+      </div>
+
+      <div class="right-section">
+        <h4>Recently Played</h4>
+        <ul id="recentPlayed"></ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- MUSIC PLAYER -->
+  <div class="player" id="player">
+    <div class="player-left">
+      <img id="playerCover" alt="cover" src="">
+      <div class="player-meta">
+        <div id="playerTitle">Not playing</div>
+        <div id="playerArtist">—</div>
+      </div>
+    </div>
+
+    <div class="player-center">
+      <div class="controls">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+      </div>
+
+      <div class="progress">
+        <span id="curTime">0:00</span>
+        <input id="progress" type="range" min="0" max="100" value="0">
+        <span id="durTime">0:00</span>
+      </div>
+    </div>
+
+    <div class="player-right">
+      <button id="favBtn">♡</button>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="script.js"></script>
+</body>
+</html>
